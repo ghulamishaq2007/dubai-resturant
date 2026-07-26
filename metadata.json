@@ -1,0 +1,6 @@
+{
+  "name": "Dubai Caterers",
+  "description": "Luxury 3D Animated Catering Website for Dubai Caterers featuring premium design, interactive menus, and event booking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
